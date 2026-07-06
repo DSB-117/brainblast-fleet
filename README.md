@@ -31,8 +31,9 @@ Hermes:
 hermes skills install DSB-117/brainblast-fleet
 ```
 
-OpenClaw users: a native build is published on ClawHub —
-`openclaw skills install brainblast-fleet`.
+OpenClaw users: a native build is published on
+[ClawHub](https://clawhub.ai/DSB-117/brainblast-fleet) —
+`openclaw skills install @dsb-117/brainblast-fleet`.
 
 ## What you need
 
